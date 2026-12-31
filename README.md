@@ -20,8 +20,8 @@ index.html など       部品の見本ページ（機能ごとに分けてあ�
 `template/index.html` を複製し、次の2行を読み込みます。バージョンは固定してください。
 
 ```html
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/central-ui@1.1.0/dist/central-ui.css">
-<script src="https://cdn.jsdelivr.net/npm/central-ui@1.1.0/dist/central-ui.js" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/senny-dev/univercalui@main/dist/central-ui.css">
+<script src="https://cdn.jsdelivr.net/gh/senny-dev/univercalui@main/dist/central-ui.js" defer></script>
 ```
 
 `npm publish` すると上の URL で読み込めます。手元のファイルを使うなら `dist/` への相対パスに書き換えます。
